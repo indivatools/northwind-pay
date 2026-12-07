@@ -14,9 +14,9 @@ export default function RefundFilter() {
   return (
     <button
       type="button"
-      id="filter-refundable"
+      id="toggle-refundable-view"
       onClick={toggle}
-      className="rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+      className="rounded-full border border-blue-200 bg-blue-50 px-4 py-1.5 text-sm font-medium text-blue-700 hover:bg-blue-100"
     >
       {active ? "Show all transactions" : "Show refundable only"}
     </button>

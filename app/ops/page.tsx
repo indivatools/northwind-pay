@@ -20,13 +20,17 @@ export default async function TransactionsPage({
 
   return (
     <div>
-      <div className="mb-6 flex items-start justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Transactions</h1>
-          <p className="mt-1 text-sm text-slate-600">
-            Captured payments can be refunded within {REFUND_WINDOW_DAYS} days of capture.
-          </p>
-        </div>
+      <div className="mb-4">
+        <h1 className="text-2xl font-semibold tracking-tight">Transactions</h1>
+        <p className="mt-1 text-sm text-slate-600">
+          Captured payments can be refunded within {REFUND_WINDOW_DAYS} days of capture.
+        </p>
+      </div>
+
+      <div className="mb-4 flex items-center gap-2 border-b border-slate-200 pb-4">
+        <span className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+          Filters
+        </span>
         <Suspense fallback={null}>
           <RefundFilter />
         </Suspense>
